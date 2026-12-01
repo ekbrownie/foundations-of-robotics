@@ -27,6 +27,6 @@ Python • NumPy • SciPy • ROS 2 • OpenCV • MuJoCo/LeKiwi simulation •
 
 ## Attribution and scope
 
-These are collaborative course projects, incorporating course-provided starter code and shared team work. Original repository: [anabellebr22/FoundationsOfRobotics](https://github.com/anabellebr22/FoundationsOfRobotics). This portfolio organizes the supplied project files and experimental results; it does not claim sole authorship of the code. Original license declarations and AI-assisted exercise labels are retained.
+These are collaborative course projects, incorporating course-provided starter code and shared team work. This portfolio organizes the supplied project files and experimental results; it does not claim sole authorship of the code. Original license declarations and AI-assisted exercise labels are retained.
 
 The included source is a collection of project components, not a standalone ROS 2 installation. Course-provided dependencies, robot configuration and additional packages are required for some demonstrations. The code has not been end-to-end revalidated as part of this portfolio packaging.
